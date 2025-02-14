@@ -1,0 +1,29 @@
+# Topic
+[What is the theme that you are learning]
+
+# Time
+
+Started at:
+Ended at:
+
+# Key concepts
+
+* Point 1
+* Point 2
+* Point 3
+
+# Related links
+
+[This is a link](https://google.com)
+
+# Challenges
+
+* Point 1
+* Point 2
+* Point 3
+
+# Other notes
+
+* Point 1
+* Point 2
+* Point 3
