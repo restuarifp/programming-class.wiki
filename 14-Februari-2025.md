@@ -4,6 +4,7 @@
 # Time
 
 Started at:
+
 Ended at:
 
 # Key concepts
@@ -16,7 +17,7 @@ Ended at:
 
 [This is a link](https://google.com)
 
-# Challenges
+# Challenges & Solutions
 
 * Point 1
 * Point 2
